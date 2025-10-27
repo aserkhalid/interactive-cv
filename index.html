@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alaser Al Rawahi - Interactive CV</title>
+    <meta name="description" content="Interactive 3D CV of Alaser Al Rawahi - Software Developer">
+  <script type="module" crossorigin src="./assets/index-CJPk5Y6L.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-hase9wnu.css">
+</head>
+<body>
+    <!-- Loading Screen - TEMPORARILY DISABLED FOR DEBUGGING -->
+    <div id="loading-screen" style="display: none;">
+        <div class="loading-content">
+            <h1>ALASER AL RAWAHI</h1>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+                        <div class="loading-progress"></div>
+                    </div>
+                    <p class="loading-percentage">0%</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Canvas -->
+    <canvas id="webgl-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav id="main-nav">
+        <div class="nav-brand">
+            <span class="nav-name">ALASER AL RAWAHI</span>
+            <span class="nav-title">Software Developer</span>
+        </div>
+        <div class="nav-links">
+            <button class="nav-btn active" data-section="0">
+                <span class="nav-color-box" style="background: #00ff88;"></span>
+                <span>Home</span>
+            </button>
+            <button class="nav-btn" data-section="1">
+                <span class="nav-color-box" style="background: #0088ff;"></span>
+                <span>Education</span>
+            </button>
+            <button class="nav-btn" data-section="2">
+                <span class="nav-color-box" style="background: #ff0088;"></span>
+                <span>Skills</span>
+            </button>
+            <button class="nav-btn" data-section="3">
+                <span class="nav-color-box" style="background: #ffaa00;"></span>
+                <span>Experience</span>
+            </button>
+            <button class="nav-btn" data-section="4">
+                <span class="nav-color-box" style="background: #00ffff;"></span>
+                <span>Projects</span>
+            </button>
+            <button class="nav-btn" data-section="5">
+                <span class="nav-color-box" style="background: #ff00ff;"></span>
+                <span>Contact</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Content Overlays -->
+    <div id="content-overlay">
+        <!-- Home Section -->
+        <div class="content-section active" data-section="0">
+            <!-- Stats moved outside content section -->
+        </div>
+
+        <!-- Education Section -->
+        <div class="content-section" data-section="1">
+            <div class="section-content">
+                <h2 class="section-title">Education Journey</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2025 - 2027</span>
+                            <h3>IUT de Nice Cote d'Azur</h3>
+                            <p class="timeline-degree">BUT Informatique</p>
+                            <div class="timeline-tags">
+                                <span class="tag">Databases</span>
+                                <span class="tag">OOP</span>
+                                <span class="tag">Functional Programming</span>
+                                <span class="tag">Algorithms</span>
+                                <span class="tag">Networks</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2023 - 2025</span>
+                            <h3>Universite de Strasbourg</h3>
+                            <p class="timeline-degree">Licence Informatique</p>
+                            <div class="timeline-tags">
+                                <span class="tag">Programming</span>
+                                <span class="tag">Algorithms</span>
+                                <span class="tag">Architecture</span>
+                                <span class="tag">Databases</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2021 - 2023</span>
+                            <h3>Universite de Limoges</h3>
+                            <p class="timeline-degree">Foundation Program</p>
+                            <div class="timeline-tags">
+                                <span class="tag">DELF B2</span>
+                                <span class="tag">Python</span>
+                                <span class="tag">Java</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Graduated 2021</span>
+                            <h3>Dorat Al-Khaleej Private School</h3>
+                            <p class="timeline-degree">Scientific Certificate - 97.2/100</p>
+                            <div class="timeline-tags">
+                                <span class="tag">Mathematics</span>
+                                <span class="tag">Physics</span>
+                                <span class="tag">Chemistry</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Skills Section -->
+        <div class="content-section" data-section="2">
+            <div class="section-content">
+                <h2 class="section-title">Technical Arsenal</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3 class="category-title">Programming Languages</h3>
+                        <div class="skill-items">
+                            <div class="skill-item" data-level="90">
+                                <span class="skill-name">C / C++</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-level="85">
+                                <span class="skill-name">Python</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-level="85">
+                                <span class="skill-name">Java</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-level="75">
+                                <span class="skill-name">Haskell</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-level="80">
+                                <span class="skill-name">SQL</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-level="70">
+                                <span class="skill-name">Assembly (x86)</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 70%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-level="75">
+                                <span class="skill-name">Bash</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-level="80">
+                                <span class="skill-name">HTML / CSS / JS</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3 class="category-title">Tools & Technologies</h3>
+                        <div class="tech-grid">
+                            <div class="tech-item">Git</div>
+                            <div class="tech-item">GitHub</div>
+                            <div class="tech-item">GitLab</div>
+                            <div class="tech-item">Linux</div>
+                            <div class="tech-item">MySQL</div>
+                            <div class="tech-item">PostgreSQL</div>
+                            <div class="tech-item">Eclipse</div>
+                            <div class="tech-item">Geany</div>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3 class="category-title">Languages</h3>
+                        <div class="language-items">
+                            <div class="language-item">
+                                <span class="lang-name">Arabic</span>
+                                <span class="lang-level">Native</span>
+                            </div>
+                            <div class="language-item">
+                                <span class="lang-name">English</span>
+                                <span class="lang-level">C1+</span>
+                            </div>
+                            <div class="language-item">
+                                <span class="lang-name">French</span>
+                                <span class="lang-level">B2</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Experience Section -->
+        <div class="content-section" data-section="3">
+            <div class="section-content">
+                <h2 class="section-title">Professional Experience</h2>
+                <div class="experience-grid">
+                    <div class="experience-card">
+                        <div class="card-header">
+                            <h3>Technical Workshop Intern</h3>
+                            <span class="card-date">July 2025</span>
+                        </div>
+                        <p class="card-company">Falcons Oil Field Services - Nizwa, Oman</p>
+                        <ul class="card-details">
+                            <li>Assisted in maintenance and repair of GPS and electronic devices</li>
+                            <li>Organized technical data and documentation</li>
+                            <li>Implemented prototype of an automated alarm system for maintenance tracking</li>
+                        </ul>
+                    </div>
+                    <div class="experience-card">
+                        <div class="card-header">
+                            <h3>Programming & Algorithms Training</h3>
+                            <span class="card-date">Summer 2019</span>
+                        </div>
+                        <p class="card-company">India</p>
+                        <ul class="card-details">
+                            <li>Completed intensive C++ and algorithms training course</li>
+                            <li>Strengthened problem-solving and programming fundamentals</li>
+                            <li>Developed algorithmic thinking and optimization skills</li>
+                        </ul>
+                    </div>
+                    <div class="experience-card">
+                        <div class="card-header">
+                            <h3>English Language Training</h3>
+                            <span class="card-date">Summer 2018</span>
+                        </div>
+                        <p class="card-company">United Kingdom</p>
+                        <ul class="card-details">
+                            <li>Completed 2-month English immersion program</li>
+                            <li>Focused on academic and professional communication</li>
+                            <li>Enhanced cross-cultural communication skills</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Projects Section -->
+        <div class="content-section" data-section="4">
+            <div class="section-content">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-icon blockchain-icon"></div>
+                        <h3>Blockchain-Based Card Game</h3>
+                        <div class="project-tech">
+                            <span class="tech-badge">C</span>
+                            <span class="tech-badge">Java</span>
+                            <span class="tech-badge">PostgreSQL</span>
+                        </div>
+                        <p class="project-description">
+                            Built a secure multiplayer card game using a C-based blockchain for transaction 
+                            verification. Designed and managed server-side logic, ensuring robust synchronization 
+                            between Java clients and PostgreSQL database.
+                        </p>
+                        <div class="project-highlights">
+                            <span class="highlight">Blockchain Implementation</span>
+                            <span class="highlight">Multiplayer Sync</span>
+                            <span class="highlight">Database Management</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-icon assembly-icon"></div>
+                        <h3>Snake Game in Assembly</h3>
+                        <div class="project-tech">
+                            <span class="tech-badge">Assembly (x86)</span>
+                        </div>
+                        <p class="project-description">
+                            Developed a complete Snake game from scratch using Assembly language. Optimized 
+                            memory operations for rendering and achieved smooth performance through efficient 
+                            register and stack management.
+                        </p>
+                        <div class="project-highlights">
+                            <span class="highlight">Low-Level Programming</span>
+                            <span class="highlight">Memory Optimization</span>
+                            <span class="highlight">Performance Tuning</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-icon automation-icon"></div>
+                        <h3>Automated Maintenance Alarm System</h3>
+                        <div class="project-tech">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Excel Integration</span>
+                        </div>
+                        <p class="project-description">
+                            Designed a smart software system that automatically sends alerts when machines 
+                            require maintenance or inspection. Integrated alert data with Excel worksheets 
+                            for real-time tracking and reporting.
+                        </p>
+                        <div class="project-highlights">
+                            <span class="highlight">Automation</span>
+                            <span class="highlight">Real-time Alerts</span>
+                            <span class="highlight">Data Integration</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="content-section" data-section="5">
+            <div class="section-content">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">@</div>
+                            <div class="contact-details">
+                                <span class="contact-label">Email</span>
+                                <a href="mailto:alrawahi.alaser@gmail.com">alrawahi.alaser@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-details">
+                                <span class="contact-label">Phone</span>
+                                <a href="tel:+33754323655">+33 7 54 32 36 55</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">&#x1F4CD;</div>
+                            <div class="contact-details">
+                                <span class="contact-label">Location</span>
+                                <span>Nice, France</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">in</div>
+                            <div class="contact-details">
+                                <span class="contact-label">LinkedIn</span>
+                                <a href="https://www.linkedin.com/in/alaser-al-rawahi/" target="_blank">linkedin.com/in/alaser-al-rawahi</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">gh</div>
+                            <div class="contact-details">
+                                <span class="contact-label">GitHub</span>
+                                <a href="https://github.com/aserkhalid" target="_blank">github.com/aserkhalid</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-additional">
+                        <div class="info-card">
+                            <h3>Additional Information</h3>
+                            <ul>
+                                <li>Recipient of a fully funded scholarship from the Government of Oman</li>
+                                <li>Holder of a valid driver's license</li>
+                                <li>Available for internships and full-time opportunities</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Particle Background -->
+    <div id="particles-container"></div>
+
+    <!-- Stats Panel (Bottom Left) -->
+    <div id="stats-panel">
+        <div class="stat-item">
+            <span class="stat-number">10</span>
+            <span class="stat-label">Languages</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number">5</span>
+            <span class="stat-label">Years</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number">10+</span>
+            <span class="stat-label">Projects</span>
+        </div>
+    </div>
+
+    <!-- Action Links (Bottom Right) -->
+    <div id="action-links">
+        <a href="https://github.com/aserkhalid" target="_blank" class="action-link">GitHub</a>
+        <a href="https://www.linkedin.com/in/alaser-al-rawahi/" target="_blank" class="action-link">LinkedIn</a>
+    </div>
+
+    <!-- Help Message -->
+    <div id="help-message">
+        <p>💡 <strong>Tip:</strong> Press <kbd>R</kbd> + move mouse to rotate | Click colored boxes to navigate</p>
+    </div>
+
+</body>
+</html>
