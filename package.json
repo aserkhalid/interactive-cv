@@ -1,0 +1,30 @@
+{
+  "name": "alaser-interactive-cv",
+  "version": "1.0.0",
+  "description": "An interactive 3D CV showcasing Alaser Al Rawahi's experience and skills",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "gh-pages -d dist"
+  },
+  "keywords": [
+    "cv",
+    "portfolio",
+    "3d",
+    "interactive",
+    "threejs"
+  ],
+  "author": "Alaser Al Rawahi",
+  "license": "MIT",
+  "dependencies": {
+    "gsap": "^3.12.5",
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "terser": "^5.36.0",
+    "vite": "^5.0.11"
+  }
+}
